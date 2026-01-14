@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  height: 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d93025;
+}
+
+.header input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background: #f1f3f4;
+}
+
+.profile {
+  width: 35px;
+  height: 35px;
+  background: #1a73e8;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #f1f3f4;
+  padding: 15px;
+}
+
+.compose {
+  width: 100%;
+  padding: 10px;
+  background: #c2e7ff;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-bottom: 5px;
+}
+
+.sidebar li:hover,
+.sidebar .active {
+  background: #e8f0fe;
+  font-weight: bold;
+}
+
+/* Emails */
+.emails {
+  flex: 1;
+  background: #ffffff;
+}
+
+.email {
+  display: flex;
+  padding: 12px 20px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.email:hover {
+  background: #f5f7f7;
+}
+
+.email.unread {
+  font-weight: bold;
+  background: #f2f6fc;
+}
+
+.sender {
+  width: 150px;
+}
+
+.subject {
+  flex: 1;
+  color: #555;
+}
+
+.time {
+  font-size: 12px;
+  color: #888;
+}
